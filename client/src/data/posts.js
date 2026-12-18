@@ -1,0 +1,136 @@
+import IMG from './images.js';
+
+// Articles for the Guides page. Kept them general - not legal or financial advice.
+// Body is a list of blocks: { h } for a heading, { p } for a paragraph, { list } for bullets.
+const posts = [
+  {
+    slug: 'carpet-vs-built-up-vs-super-built-up-area',
+    title: 'Carpet, built-up and super built-up area: what you actually pay for',
+    excerpt: 'Three numbers describe the same flat. Here is what each one includes, and which one RERA says builders must quote.',
+    category: 'Buying guide',
+    date: '2026-11-20',
+    readMins: 5,
+    cover: IMG.livingWindow,
+    body: [
+      { p: 'When you compare apartments, you will see three different area figures. They can differ by 30% or more for the same home, so it pays to know exactly what each one measures.' },
+      { h: 'Carpet area' },
+      { p: 'Carpet area is the space you can actually use inside your flat. Under the Real Estate (Regulation and Development) Act, 2016, it is the net usable floor area, excluding the external walls, service shafts, your exclusive balcony or verandah and any exclusive open terrace. Internal partition walls are included.' },
+      { p: 'Since RERA came into force, developers must sell and advertise apartments on the basis of carpet area. That is why every price on our project pages is quoted against carpet area.' },
+      { h: 'Built-up area' },
+      { p: 'Built-up area adds the thickness of the walls and your private balcony to the carpet area. It is typically 10–15% more than carpet area.' },
+      { h: 'Super built-up area' },
+      { p: 'Super built-up (or saleable) area adds a proportionate share of common spaces such as lobbies, staircases, lift wells and sometimes the clubhouse. The difference from carpet area is often called the loading.' },
+      { h: 'How to compare two projects' },
+      { list: [
+        'Always compare price per sq.ft of carpet area, not super built-up area.',
+        'Ask for a room-wise dimension sheet and check it against the floor plan.',
+        'Check that the carpet area in the agreement for sale matches the RERA registration.',
+        'Balconies are useful space but are not part of carpet area, so compare them separately.',
+      ] },
+    ],
+  },
+  {
+    slug: 'home-loan-document-checklist',
+    title: 'Home loan document checklist for salaried and self-employed buyers',
+    excerpt: 'Keep these papers ready before you book, and your loan sanction can move in days instead of weeks.',
+    category: 'Home loans',
+    date: '2026-10-28',
+    readMins: 4,
+    cover: IMG.meeting,
+    body: [
+      { p: 'Most delays in home loan sanctions come from missing documents. Banks differ slightly, but the list below covers what nearly every lender in India will ask for.' },
+      { h: 'For every applicant' },
+      { list: [
+        'PAN card and Aadhaar card',
+        'Recent passport-size photographs',
+        'Address proof (Aadhaar, passport, utility bill or rent agreement)',
+        'Bank statements for the last 6 months',
+        'Details of existing loans, if any',
+      ] },
+      { h: 'Salaried applicants' },
+      { list: [
+        'Salary slips for the last 3 months',
+        'Form 16 for the last 2 years',
+        'Employment certificate or offer letter if you changed jobs recently',
+      ] },
+      { h: 'Self-employed applicants' },
+      { list: [
+        'Income tax returns for the last 2–3 years, with computation of income',
+        'Audited balance sheet and profit & loss statement',
+        'Business proof such as GST registration, shop act licence or partnership deed',
+      ] },
+      { h: 'Property documents' },
+      { p: 'For a project with us, our team shares the agreement for sale, RERA registration, approved plans and title documents directly with your bank. For a resale home you will also need the chain of previous sale deeds and a no-objection certificate from the society.' },
+      { h: 'Tips to get a better rate' },
+      { list: [
+        'Check your credit score before applying and fix any errors in the report.',
+        'Adding an earning co-applicant can raise your eligible loan amount.',
+        'Compare the total cost, including processing fees, not only the interest rate.',
+      ] },
+    ],
+  },
+  {
+    slug: 'what-rera-registration-means-for-buyers',
+    title: 'What RERA registration means for you as a home buyer',
+    excerpt: 'RERA changed how projects are sold in India. These are the protections that matter most when you book a flat.',
+    category: 'Legal basics',
+    date: '2026-09-15',
+    readMins: 6,
+    cover: IMG.underConstruction,
+    body: [
+      { p: 'The Real Estate (Regulation and Development) Act, 2016 created a regulator in every state. In Maharashtra it is MahaRERA, and in Madhya Pradesh it is MPRERA. Most new projects above a minimum size must be registered before they are advertised or sold.' },
+      { h: 'How to check a project' },
+      { list: [
+        'Find the registration number on the brochure, website or advertisement.',
+        'Search it on the state RERA website to see the approved plan, timeline and the promoter\'s details.',
+        'Check the quarterly progress updates the developer files on the portal.',
+      ] },
+      { h: 'Key protections' },
+      { list: [
+        'Sale on carpet area: prices must be quoted on the usable area of your home.',
+        'Separate project account: a large share of the money collected must be kept in a dedicated account and used for that project.',
+        'Fixed timelines: the possession date in the registration is binding, and delays can attract interest payable to the buyer.',
+        'Structural defect liability: the developer remains responsible for fixing structural defects for five years after possession.',
+        'Grievance redressal: buyers can file a complaint with the state authority.',
+      ] },
+      { h: 'Before you sign' },
+      { p: 'Read the agreement for sale carefully, compare the specifications and possession date with what is registered, and keep copies of every payment receipt. For specific legal questions, consult a lawyer.' },
+    ],
+  },
+  {
+    slug: 'site-visit-checklist',
+    title: 'Your site visit checklist: 12 things to check before booking',
+    excerpt: 'A sample flat shows the best version of a home. Use this list to see the rest of the picture.',
+    category: 'Buying guide',
+    date: '2026-08-30',
+    readMins: 4,
+    cover: IMG.crewSite,
+    body: [
+      { p: 'A site visit is your best chance to judge a project for yourself. Go on a weekday if you can, and spend some time outside the sample flat.' },
+      { h: 'At the site' },
+      { list: [
+        'Is construction progress in line with the stage you were told?',
+        'How is the quality of concrete, brickwork and plaster on floors already built?',
+        'Where are the water tanks, STP and transformer placed in relation to your unit?',
+        'Which direction does your flat face, and how much daylight does it get?',
+        'Will future buildings block your view or ventilation?',
+        'How many lifts serve each wing?',
+      ] },
+      { h: 'In the neighbourhood' },
+      { list: [
+        'Travel time to your workplace at peak hours',
+        'Schools, hospitals and daily markets within a short drive',
+        'Water supply and whether the area floods in the monsoon',
+        'Public transport and road condition up to the gate',
+      ] },
+      { h: 'Paperwork to ask for' },
+      { list: [
+        'RERA registration and approved building plan',
+        'A full cost sheet with every charge listed',
+      ] },
+      { p: 'Our team can arrange a guided visit with pick-up and drop. Book one from any project page.' },
+    ],
+  },
+];
+
+export default posts;
