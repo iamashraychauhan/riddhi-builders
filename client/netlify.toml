@@ -1,0 +1,45 @@
+# Netlify settings. In the Netlify UI set Base directory = client (everything else comes from here).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  # No API deployed yet, so the site runs on the bundled sample projects.
+  # Flip to "false" once the Render API is live.
+  VITE_DEMO_FALLBACK = "true"
+
+# Once the API is on Render, uncomment these two blocks and put in the real Render URL.
+# Netlify then forwards /api calls to it, so the browser only ever talks to one domain.
+#
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://YOUR-RENDER-APP.onrender.com/api/:splat"
+#   status = 200
+#   force = true
+#
+# [[redirects]]
+#   from = "/sitemap.xml"
+#   to = "https://YOUR-RENDER-APP.onrender.com/sitemap.xml"
+#   status = 200
+#   force = true
+
+# React Router handles the URLs, so every path serves index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Vite puts a hash in asset filenames, so these can be cached forever
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

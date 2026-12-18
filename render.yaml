@@ -1,0 +1,37 @@
+# Render Blueprint: one web service that runs the API and serves the React build.
+# In Render: New > Blueprint > pick this repo. Then set the secret env vars in the dashboard.
+services:
+  - type: web
+    name: riddhi-builders
+    runtime: node
+    plan: starter            # free plans sleep when idle; use a paid plan for a client site
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 20
+      - key: SERVE_CLIENT
+        value: "true"
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false        # e.g. https://riddhibuilders.in,https://www.riddhibuilders.in
+      - key: SITE_URL
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: LEAD_NOTIFY_EMAIL
+        sync: false
