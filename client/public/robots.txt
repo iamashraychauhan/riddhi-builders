@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://riddhibuilders.netlify.app/sitemap.xml
+Sitemap: https://riddhi-builders.netlify.app/sitemap.xml

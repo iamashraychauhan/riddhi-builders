@@ -11,7 +11,7 @@ export const SITE = {
   address: 'Site office, Wardha Road, Nagpur, Maharashtra', // TODO: confirm with client
   mapQuery: 'Wardha Road, Nagpur',
   hours: 'Mon – Sat, 10:00 AM – 7:00 PM',
-  url: 'https://riddhibuilders.netlify.app',
+  url: 'https://riddhi-builders.netlify.app',
   credit: { label: 'iamashraychauhan', url: 'https://ashraychauhan.netlify.app/' },
   social: {
     instagram: '#',

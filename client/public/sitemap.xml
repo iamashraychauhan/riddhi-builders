@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Static fallback. In production the API serves an up-to-date /sitemap.xml built from the database. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://riddhibuilders.netlify.app/</loc><priority>1.0</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/projects</loc><priority>0.9</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/projects/riddhi-heights</loc><priority>0.8</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/projects/riddhi-greens</loc><priority>0.8</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/projects/riddhi-business-park</loc><priority>0.8</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/projects/riddhi-villas</loc><priority>0.8</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/projects/riddhi-residency</loc><priority>0.8</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/projects/riddhi-enclave</loc><priority>0.8</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/about</loc><priority>0.7</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/services</loc><priority>0.7</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/gallery</loc><priority>0.6</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/blog</loc><priority>0.6</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/blog/carpet-vs-built-up-vs-super-built-up-area</loc><priority>0.5</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/blog/home-loan-document-checklist</loc><priority>0.5</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/blog/what-rera-registration-means-for-buyers</loc><priority>0.5</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/blog/site-visit-checklist</loc><priority>0.5</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/contact</loc><priority>0.7</priority></url>
-  <url><loc>https://riddhibuilders.netlify.app/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/projects</loc><priority>0.9</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/projects/riddhi-heights</loc><priority>0.8</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/projects/riddhi-greens</loc><priority>0.8</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/projects/riddhi-business-park</loc><priority>0.8</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/projects/riddhi-villas</loc><priority>0.8</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/projects/riddhi-residency</loc><priority>0.8</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/projects/riddhi-enclave</loc><priority>0.8</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/about</loc><priority>0.7</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/services</loc><priority>0.7</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/gallery</loc><priority>0.6</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/blog</loc><priority>0.6</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/blog/carpet-vs-built-up-vs-super-built-up-area</loc><priority>0.5</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/blog/home-loan-document-checklist</loc><priority>0.5</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/blog/what-rera-registration-means-for-buyers</loc><priority>0.5</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/blog/site-visit-checklist</loc><priority>0.5</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/contact</loc><priority>0.7</priority></url>
+  <url><loc>https://riddhi-builders.netlify.app/privacy-policy</loc><priority>0.3</priority></url>
 </urlset>
