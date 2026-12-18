@@ -1,0 +1,14 @@
+{
+  "name": "riddhi-builders",
+  "private": true,
+  "description": "Riddhi Builders real-estate website (MERN)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:api": "npm --prefix server run dev",
+    "dev:web": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client ci --include=dev && npm --prefix client run build && npm --prefix server ci --omit=dev",
+    "start": "npm --prefix server start"
+  },
+  "engines": { "node": ">=18" }
+}
